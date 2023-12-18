@@ -1,0 +1,1 @@
+# MOA's rule
